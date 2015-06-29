@@ -9,7 +9,7 @@ Pypot dispose d'un _Primitive Manager_, qui se charge de cette exécution parall
 ## Fonctionnement général
 
 Les primitives sont des classes abstraites comportant plusieurs méthodes :
-* _\_\_init\_\_()_, permettant d’initialiser cette classe avec différents paramètres
+* \_\__init\_\_()_, permettant d’initialiser cette classe avec différents paramètres
 * _start()_, qui lance cette primitive en appelant la méthode run()
 * _stop()_, qui arrête cette primitive
 * _setup()_, qui est toujours lancée lors de l’appel de la méthode start(), afin de fixer différents paramètres.
