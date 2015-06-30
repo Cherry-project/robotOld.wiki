@@ -29,13 +29,12 @@ Ainsi, pour créer notre propre primitive, il faut dériver cette classe, et au 
 # Utilisation
 
 ## Attachement au robot
-Pour pouvoir l'utiliser par la suite, il faut alors instancier cette classe pour ensuite la passer en paramêtre à la méthode _attach\_primitive()_ du robot, en lui mettant un nom pour l'utiliser par la suite.
-
-Exemple ?
+Pour pouvoir l'utiliser par la suite, il faut alors instancier cette classe pour ensuite la passer en paramêtre à la méthode _attach\_primitive()_ du robot, en lui mettant un nom pour l'utiliser par la suite :
+`robot.attach_primitive(NomClasse(), nom)`
 
 ## Lancement de la primitive
-l'attachement au robot grâce à la méthode précédente crée un agrégat à la classe _robot_. Il faut alors lancer la métthode _start()_ de cet agrégat.
-
+l'attachement au robot grâce à la méthode précédente crée un agrégat à la classe _robot_. Il faut alors lancer la méthode _start()_ de cet agrégat :
+`robot.nom.start()`
 
 # LoopPrimitive
 
