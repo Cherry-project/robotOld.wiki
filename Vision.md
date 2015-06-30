@@ -13,7 +13,7 @@ Nous utilisont pour l'instant "**Mettre le nom**", mais peux être changé dans 
 
 La detection de visage ne pose pas de problème et est assez robuste aux changements de luminosité.
 
-Nous la lançons grâce à la LoopPrimitive(METTRE UN LIEN VERS PRIMITIVE QUAND FAIT) _run\_look_, qui lance à une fréquence de 50Hz des fonctions présentes dans _camera.py_
+Nous la lançons grâce à la [[LoopPrimitive|Les Primitives]] _run\_look_, qui lance à une fréquence de 50Hz des fonctions présentes dans _camera.py_
 
 # Tracking
 
