@@ -28,4 +28,13 @@ Enfin, il pourra aussi délivrer des messages médicaux, afin d'aider les médec
 
 # Prise en main/Tutos
 
+* [Lancement d'un notebook et tutoriel de manipulation du robot]
+* [Rajout d'une primitive]
+* [rajout d'un "composant"]           (écran, haut-parleur, ...)
+
 # Liens utiles
+
+* [Python 2.7]
+* [Pypot]
+* [OpenCv]
+* [Autres bibliothèques]
