@@ -5,7 +5,8 @@ Les moteurs du robot sont actuellement des [dynamixels](http://www.robotis.com/x
 (Mettre une photo de poppy avec ses moteurs, leurs nom et leurs id ?)
 
 Les moteurs de poppy ont tous un nom et un id.
-Vous pouvez avoir accès à la liste des moteurs du robot en tapant par exemple
+Vous pouvez avoir accès à la liste des moteurs du robot en tapant par exemple :
+
 `{(m.name, m.id) for m in cherry.robot.motors}`
 
 Ainsi, nous pouvons y avoir accès et les contrôler :
