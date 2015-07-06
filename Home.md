@@ -20,11 +20,11 @@ Enfin, il pourra aussi délivrer des messages médicaux, afin d'aider les médec
 * [Moteurs](Les moteurs)
 * [Primitive](Les primitives)
 * [Vision](Vision)
-* [Parole](Parole)
+* [Parole]
 
-* [Architecture](Architecture)
+* [Architecture]
 
-* [Autres modules](Autres modules
+* [Autres modules]
 
 # Prise en main/Tutos
 
