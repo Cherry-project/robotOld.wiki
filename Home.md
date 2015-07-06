@@ -21,7 +21,6 @@ Enfin, il pourra aussi délivrer des messages médicaux, afin d'aider les médec
 * [Primitive](Les primitives)
 * [Vision](La vision)
 * [Parole](La parole)
-
 * [Architecture](L'architecture)
 * [Autres modules](Autres modules)
 
