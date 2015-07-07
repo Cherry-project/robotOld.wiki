@@ -13,7 +13,7 @@ Nous utilisont pour l'instant un classifieur de haart, mais peux être changé d
 
 La detection de visage ne pose pas de problème et est assez robuste aux changements de luminosité.
 
-Nous la lançons grâce à la [[LoopPrimitive|Les Primitives]] _run\_look_, qui lance à une fréquence de 50Hz des fonctions présentes dans _camera.py_
+Nous la lançons grâce à la [[LoopPrimitive|Les Primitives]] _run\_look_, qui lance à une fréquence de 50Hz des fonctions présentes dans [_camera.py_](https://github.com/Cherry-project/cherry-software/blob/master/src/vision/camera.py), principalement la méthode _runCaptureLoop2_
 
 # Tracking
 
@@ -23,3 +23,8 @@ A l'avenir, la mise en place d'un vrai [PID](https://fr.wikipedia.org/wiki/R%C3%
 
 # Identification
 
+Pour l'identification, nous utilisons un modèle de reconnaissance de face, implémenté dans OpenCV, qui marche en prenant et stockant plusieurs photos, pour ensuite faire des comparaisons. C'est comparaisons se font aussi dans le fichier [_camera.py_](https://github.com/Cherry-project/cherry-software/blob/master/src/vision/camera.py), dans la fonction
+
+
+Pour l'instant, nous stockons nos photos en local, dans le dossier [img](https://github.com/Cherry-project/cherry-software/tree/master/utils/img). Ce système devra surement être changé par la suite, afin d'éviter le surchargement de la carte odroid, qui est déjà limité en place.
+De plus, une séparation plus claire du code entre la détection et la reconnaissance du visage est peut-être aussi envisageable pour plus de lisibilité du code.
