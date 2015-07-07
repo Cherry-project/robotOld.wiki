@@ -9,7 +9,7 @@ Ici, le but est de pouvoir detecter les visages, les suivre pour ensuite les ide
 Pour la détection du visage, nous utilisont la méthode de [Viola and Jones](https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Viola_et_Jones), une méthode découverte en 2001, et très largement utilisé pour la détection d'objet.
 
 Elle utilise des classifieurs entrainés, qui sont directement présent dans OpenCV.
-Nous utilisont pour l'instant "**Mettre le nom**", mais peux être changé dans le fichier _cherry.py_, ligne **Mettre**.
+Nous utilisont pour l'instant un classifieur de haart, mais peux être changé dans le fichier (cherry.py)[https://github.com/Cherry-project/cherry-software/blob/master/src/cherry.py], en changeant le _cascadePath_ dans la méthode *\_\_init\_\_()* de la classe Cherry.
 
 La detection de visage ne pose pas de problème et est assez robuste aux changements de luminosité.
 
