@@ -17,7 +17,7 @@ Nous la lançons grâce à la [[LoopPrimitive|Les Primitives]] _run\_look_, qui 
 
 # Tracking
 
-Ici, il faut s'assurer que le visage détecté est au centre de la caméra. Pour l'instant c'est une [[LoopPrimitive|Les Primitives]] qui corrige le placement en récupérant les attributs de la classe caméra, eux même mis à jour par les fonctions de détection (présente dans _camera.py_).
+Ici, il faut s'assurer que le visage détecté est au centre de la caméra. Pour l'instant c'est une [[LoopPrimitive|Les Primitives]] qui corrige le placement en récupérant les attributs de la classe caméra, eux même mis à jour par les fonctions de détection (présente dans [_camera.py_](https://github.com/Cherry-project/cherry-software/blob/master/src/vision/camera.py)).
 
 A l'avenir, la mise en place d'un vrai [PID](https://fr.wikipedia.org/wiki/R%C3%A9gulateur_PID) est à envisager pour plus de fluidité
 
