@@ -1,10 +1,14 @@
 Les moteurs du robot sont actuellement des [dynamixels](http://www.robotis.com/xe/dynamixel_en), et ont pour avantage, en plus d'être précis et puissant, d'avoir deux modes de fonctionnement, un mode normal pour contrôler les moteurs logiciellement, et un mode compliant où les moteurs sont souples et non résistant, ce qui permet de pouvoir leurs donner l'angle voulu à la main.
 
 # Les moteurs dans Poppy
-
-(Mettre une photo de poppy avec ses moteurs, leurs nom et leurs id ?)
-
 Les moteurs de poppy ont tous un nom et un id.
+
+
+Voici Poppy-humanoïde avec tout ses moteurs.
+![Moteurs de Poppy](http://image.noelshack.com/fichiers/2015/28/1436345522-moteurs.png)
+
+Cependant, nous avons un Poppy-Torso, ce qui implique que nous n'avons pas tout les moteurs. (il nous manquent ceux des jambes, et les deux du bas du torse, abs_x et abs_y)
+
 Vous pouvez avoir accès à la liste des moteurs du robot en tapant par exemple :
 
 `{(m.name, m.id) for m in cherry.robot.motors}`
