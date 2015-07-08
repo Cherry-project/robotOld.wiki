@@ -1,4 +1,4 @@
-Les moteurs du robot sont actuellement des [dynamixels](http://www.robotis.com/xe/dynamixel_en), et ont pour avantage, en plus d'être précis et puissant, d'avoir deux modes de fonctionnement, un mode normal pour contrôler les moteurs logiciellement, et un mode compliant où les moteurs sont souples et non résistant, ce qui permet de pouvoir leurs donner l'angle voulu à la main.
+Les moteurs du robot sont actuellement des [dynamixels](http://www.robotis.com/xe/dynamixel_en). En plus d'être précis et puissant, ils présentent l'avantage d'avoir deux modes de fonctionnement : un mode normal pour contrôler les moteurs logiciellement, et un mode compliant dans lequel les moteurs sont souples et non résistants, ce qui permet de pouvoir les positionner à la main.
 
 # Les moteurs dans Poppy
 Les moteurs de poppy ont tous un nom et un id.
@@ -23,4 +23,4 @@ dans la suite, `m` désignera `cherry.robot.motor_name`
 * Récupérer la position : `m.present_position`
 * Fixer une vitesse limite : `m.moving_speed = 70` (0 pour enlever la limite de vitesse)
 
-Et d'autres choses, pour plus d'information, allez voir [la documentation pypot](https://poppy-project.github.io/pypot/pypot.dynamixel.html#module-pypot.dynamixel.motor) sur ces moteurs
+Ceci est une liste non exhaustive, pour plus d'informations allez voir [la documentation pypot](https://poppy-project.github.io/pypot/pypot.dynamixel.html#module-pypot.dynamixel.motor) sur ces moteurs.
