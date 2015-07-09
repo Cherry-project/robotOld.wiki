@@ -23,7 +23,7 @@ Enfin, il peut aussi délivrer des messages médicaux, pour aider les médecins.
 
 # Prise en main/Tutos
 
-* [Lancement d'un notebook et tutoriel de manipulation du robot]
+* [Les notebooks](Notebook)
 * [Rajout d'une primitive]
 * [rajout d'un "composant"]           (écran, haut-parleur, ...)
 
