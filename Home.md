@@ -25,7 +25,7 @@ Enfin, il peut aussi délivrer des messages médicaux, pour aider les médecins.
 
 * [Les notebooks](Notebook)
 * [Rajout d'une primitive](Implémentation primitive)
-* [rajout d'un "composant"](Rajout composant) (écran, haut-parleur, ...)
+* [Rajout d'un "composant"](Rajout composant) (écran, haut-parleur, ...)
 
 # Liens utiles
 
