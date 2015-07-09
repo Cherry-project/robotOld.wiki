@@ -12,6 +12,11 @@ Après, il faut créer la classe en elle même, dérivant de la classe Primitive
 
 # Implémentation des méthodes
 
-# Liaison avec le robot
+Il faut maintenant pouvoir instancier ces classes en ré implémentant au moins les méthodes abstraite en y mettant le code désirée pour faire ce que l'on veux, c'est à dire la méthode *run()* pour les primitives, et la méthode *update()* pour les loopPrimitives.
 
-# Appel
+De même, de nombreuses autre méthode peuvent être surcharger, allez voir la page wiki des [primitives](Les primitives) ou la [documentation officiel](https://poppy-project.github.io/pypot/pypot.primitive.html) pour plus d'informations sur ces autres méthodes.
+
+
+# Liaison avec le robot et appel
+
+Une fois la primitive créer, il faut ensuite pouvoir la lier au robot afin de pouvoir l'utiliser :
