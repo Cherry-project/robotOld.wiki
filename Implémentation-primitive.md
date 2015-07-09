@@ -19,4 +19,14 @@ De même, de nombreuses autre méthode peuvent être surcharger, allez voir la p
 
 # Liaison avec le robot et appel
 
-Une fois la primitive créer, il faut ensuite pouvoir la lier au robot afin de pouvoir l'utiliser :
+Une fois la primitive créer, il faut ensuite pouvoir la lier au robot afin de pouvoir l'utiliser.
+
+Pour cela, il faut aller dans le fichier [*attach_primitive.py*](https://github.com/Cherry-project/cherry-software/blob/master/src/attach_primitive.py), et d'insérer les lignes, conformément aux autres :
+
+`from nomDeFichier import NomDeClasse`
+`robot.attach_primitive(NomDeClasse(params), "nom_de_primitive")`
+
+Voilà, la primitive est attaché au robot Cherry lors de son instanciation.
+
+Ensuite, si vous voulez l'utiliser, dans un notebook ou directement en code, il faut alors taper :
+`cherry.robot.nom_de_primitive.start()`
