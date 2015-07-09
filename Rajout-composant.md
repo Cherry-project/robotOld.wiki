@@ -1,0 +1,3 @@
+Cette section est là pour pouvoir rajouter par agrégat d'autres "composants" au robot, tel que actuellement existe la caméra.
+
+Pour cela, il faut créer une classe entière gérant ce composant, tel que la classe [Camera](https://github.com/Cherry-project/cherry-software/blob/master/src/vision/camera.py), pour ensuite le mettre en agrégat dans la classe [Cherry](https://github.com/Cherry-project/cherry-software/blob/master/src/cherry.py)
