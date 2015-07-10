@@ -14,4 +14,4 @@ Cela va ouvrir une page web dans laquelle vous pouvez naviguer dans vos dossier 
 
 #Tutoriel prise en main du robot
 
-Ouvrez maintenant le notebook ??? pour commencer la prise en main des fonctionnalités précédemment décrites.
+Ouvrez maintenant [ce notebook](https://github.com/Cherry-project/cherry-software/blob/master/src/tuto.ipynb) comportant les bases pour commencer la prise en main des fonctionnalités précédemment décrites.
