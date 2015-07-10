@@ -29,7 +29,7 @@ Enfin, il peut aussi délivrer des messages médicaux, pour aider les médecins.
 
 # Liens utiles
 
-* [Python 2.7]
-* [Pypot]
-* [OpenCv]
-* [Autres bibliothèques]
+* [Python 2.7](https://www.python.org/)
+* [Pypot](https://github.com/poppy-project/pypot)
+* [OpenCv](http://opencv.org/)
+* [Vrep](http://www.coppeliarobotics.com/index.html)
