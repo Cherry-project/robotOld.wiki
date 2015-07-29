@@ -4,7 +4,7 @@ D'abord vous pouvez trouver tout ce qu'il faut pour faire fonctionner Poppy sur 
 
 Attention à bien installer la version 2.7 32 bits de Python
 
-# Modules propres à Cherry
+## Modules propres à Cherry
 
 gfr
 
