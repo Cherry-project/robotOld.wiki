@@ -6,7 +6,16 @@ Attention à bien installer la version 2.7 32 bits de Python
 
 ### Modules propres à Cherry
 
-[pygame](http://www.pygame.org/download.shtml)
+[Pygame](http://www.pygame.org/download.shtml)
+
+Pour l'affichage des yeux sur le Mangascreen.
+
+
 [gTTS](https://pypi.python.org/pypi/gTTS/1.0.2)
+
+Le module de Text-to-speech de google. 
+
+
 [SoX](http://sox.sourceforge.net/)
 
+Nouveau module de lecture de mp3 (renvoyé par gTTS) pour faire parler le robot. Succède à [mp3play](https://pypi.python.org/pypi/mp3play).
