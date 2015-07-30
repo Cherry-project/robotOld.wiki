@@ -6,8 +6,7 @@ Attention à bien installer la version 2.7 32 bits de Python
 
 ### Modules propres à Cherry
 
-pygame
-gTTS
-SoX
-http://sox.sourceforge.net/
+[pygame](http://www.pygame.org/download.shtml)
+[gTTS](https://pypi.python.org/pypi/gTTS/1.0.2)
+[SoX](http://sox.sourceforge.net/)
 
