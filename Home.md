@@ -4,13 +4,16 @@ Vous découvrirez ici le but du projet et la présentation du code. Vous y trouv
 
 # Présentation du projet
 
-Le projet Cherry est un projet communautaire centré sur les usages en milieu hospitalier permettant de rompre l'isolement des enfants.
+Le projet Cherry est un projet communautaire visant à développer les usages en milieu hospitalier permettant de rompre l'isolement des enfants.
 
-Plus concrètement, notre projet utilise le robot [Poppy](https://www.poppy-project.org/) comme compagnon pour les enfants de primaire/maternelle hospitalisés. Cherry est là pour combler un manque social, il sert notamment d'intermédiaire entre l'enfant et ses amis, sa famille. Il peut aussi discuter avec lui ou encore lui proposer des jeux.
+Notre projet utilise le robot Poppy comme compagnon pour les enfants de maternelle/primaire hospitalisés. Cherry est là pour compenser une rupture sociale lors de l’hospitalisation. Il sert d'intermédiaire entre l'enfant, ses amis, sa famille et son enseignant et peut ainsi discuter avec lui ou encore lui proposer des jeux.
+Il agit également sur un plan pédagogique, afin d’inciter l'enfant à interagir avec l’espace scolaire, en lui proposant des quizz ou des jeux pédagogiques. 
 
-Il agit également sur un plan pédagogique, afin d’inciter l'enfant à travailler, en lui proposant des quizz ou des jeux pédagogiques.
+Un dernier axe exploité consiste à assister le personnel hospitalier dans l’éducation thérapeutique. En effet, un message est parfois mieux accepté par l'enfant s’il est délivré par le robot plutôt que par un adulte en blouse blanche.
 
-Enfin, il peut aussi délivrer des messages médicaux, pour aider les médecins. En effet, un message est parfois mieux accepté par l'enfant si il est délivré par le robot plutôt que par un adulte d'une blouse blanche.
+Un dernier axe exploité consiste à assister le personnel hospitalier dans l’éducation thérapeutique. En effet, un message est parfois mieux accepté par l'enfant s’il est délivré par le robot plutôt que par un adulte en blouse blanche.
+
+Pour nous aider à contribuer, n'hésitez pas pas à rejoindre notre [topic de discussion](https://forum.poppy-project.org/t/cherry-presentation/1866) sur le forum poppy.
 
 # Présentation des fonctionnalité et du code
 
