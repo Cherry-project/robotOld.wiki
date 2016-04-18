@@ -4,18 +4,28 @@ D'abord vous pouvez trouver tout ce qu'il faut pour faire fonctionner Poppy sur 
 
 Attention à bien installer la version 2.7 32 bits de Python
 
+
+### Installation de Cherry
+
+Télécharger le projet en ZIP via la page d'accueil sur github (https://github.com/Cherry-project/primitiveWS).
+
+Ouvrir ensuite une console dans le projet Dézippé, pour taper la commande `python setup.py install`
+
+Votre robot peux maintenant fonctionner grâce à 
+`from cherry import Cherry`
+`robot = Cherry()`
+
 ### Modules propres à Cherry
 
 [Pygame](http://www.pygame.org/download.shtml)
 
-Pour l'affichage des yeux sur le Mangascreen.
-
+Pour la parole.
 
 [gTTS](https://pypi.python.org/pypi/gTTS/1.0.2)
 
-Le module de Text-to-speech de google. 
+Le module de Text-to-speech de google.
 
+[Speech-recognition](https://github.com/Uberi/speech_recognition)
 
-[SoX](http://sox.sourceforge.net/)
+Une bibliothèque pour le Speech-to-text et l'enregistrement vocal.
 
-Nouveau module de lecture de mp3 (renvoyé par gTTS) pour faire parler le robot. Succède à [mp3play](https://pypi.python.org/pypi/mp3play).
